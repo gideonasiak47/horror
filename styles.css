@@ -1,0 +1,51 @@
+body {
+    background-color: grey;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.card {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: beige;
+    transition: transform 0.3s, background-color 0.3s ease;
+    box-shadow: 0px 6px 8px rgb(164, 76, 76);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+.card a {
+    display: inline-block;
+    padding: 20px;
+    background-color: brown;
+    border-radius: 5px;
+    text-decoration: none;
+    margin: 20px auto;
+    color: white;
+}
+
+.card:hover {
+    transform: scale(1.1);
+    background-color: burlywood;
+}
+
+h1::before {
+    content: "🚀 ";
+}
+h1::after {
+    content: " 🚀";
+}
+
+section {
+    display: none;
+}
+
+section:target {
+    display: block;
+}
